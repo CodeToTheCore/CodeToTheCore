@@ -1,3 +1,5 @@
+![CodeToTheCore banner](docs/banner.png)
+
 # Cornell Robertson (Cortel) · Traffikin Records
 
 Producer, audio engineer and builder. I make music under Traffikin Records, and I build the tools I make it with.
